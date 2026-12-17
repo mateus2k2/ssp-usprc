@@ -32,6 +32,4 @@ build
 gurobi
 logs
 scripts
-tunning/saves
-tunning/saves/
-tunning/saves/*
+tuning/saves
