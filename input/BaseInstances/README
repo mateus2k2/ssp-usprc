@@ -1,0 +1,13 @@
+Formato .ssp — uma instância por arquivo, autossuficiente.
+
+linha  1   nome da instância
+linha  2   maquinas operacoes ferramentas capacidade dias naoSupervisionado(Minito do iniico do periodo não supervisionado)
+
+linha  4   tempo de processamento de cada operação, em minutos
+linha  5   prioridade de cada operação             (1 = prioritária, 0 = comum)
+linha  6   job de cada operação
+linha  7   operação dentro do job                  (0, ou 1 na segunda do job reentrante)
+linha  8   conjunto de ferramentas de cada operação
+linha  9   ferramenta de cada linha da matriz
+
+linha 11+  a matriz: uma linha por ferramenta, uma coluna por operação, 1 = exigida

@@ -1,0 +1,37 @@
+src/out/*
+!src/out/dummy
+
+*.stderr
+*.stdout
+
+none.txt
+./out
+
+build/*
+./build/*
+./build/*.o
+
+__pycache__/
+*.pyc
+
+node_modules/
+
+.texto
+.tesla-tmp  
+.claude
+.tmp
+# Gurobi install + WLS license (233MB, and the .lic holds account credentials)
+gurobi/
+gurobi.log
+
+# dados de terceiros baixados para consulta (repo do Dang et al., etc.)
+.external/
+
+.vscode
+build
+gurobi
+logs
+scripts
+tunning/saves
+tunning/saves/
+tunning/saves/*
